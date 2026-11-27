@@ -163,6 +163,20 @@
     padding:  20px;
     }
     }
+    p {
+        display: block;
+        margin-top: 12px;
+        margin-bottom: 20px;
+        line-height: 1.8;
+        }
+        section {
+            display: block;
+            margin-bottom: 35px;
+            }
+            h2 {
+                margin-bottom: 20px;
+                }
+
 
    
 
