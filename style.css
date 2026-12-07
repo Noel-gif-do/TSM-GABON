@@ -344,4 +344,55 @@ TSM-GABON - DESIGN INSTITUTIONNEL
         margin-top: 20px;
     }
     }
+    /* GALERIE ONEWEB - TSM GABON */
+    .projet .galerie-images {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+    }
+    .project .galerie-images img {
+        display: block;
+        width: calc(50% - 10px);
+        height: 300px !important;
+        object-fit: contain;
+        border-radius: 10px;
+        background-color:#F4F6F5
+    }
+    /* VERSION MOBILE */
+    @media screen and (max-width: 768px) {
+        .projet .galerie-images {
+            flex-direction: column;
+        }
+        .projet .galerie-images img {
+            width: 100%;
+            height: auto;
+            max-height: 300px;
+        }
+    }
+    /* CORRETION COMPLETE GALERIE ONEWEB */
+    .project .galerie-images {
+        display:flex !important;
+        flex-wrap: wrap !important;
+        gap: 20px !important;
+        align-items: flex-start !important;
+        width: 100% !important;
+    }
+    .project .galerie-images img {
+        flex: 0 0 calc(50% - 10px) !important;
+        width: calc(50% - 10px) !important;
+        height: auto !important;
+        max-heigth: none !important;
+        object-fit: unset !important;
+        aspect-ration: auto !important;
+        display:block !important;
+    }
+    @media (max-width: 768px) {
+        .projet .galerie-images img {
+            flex: 0 0 100% !important;
+            width: 100% !important;
+        }
+        }
+
 
