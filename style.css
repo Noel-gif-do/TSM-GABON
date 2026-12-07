@@ -429,6 +429,21 @@ TSM-GABON - DESIGN INSTITUTIONNEL
             height: 180px;
         }
     }
+    .galerie-images {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        align-items: center;
+    }
+    .galerie-images img {
+        width: 100%;
+        height: auto;
+        max-height: 1200px;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto;
+    }
     
 
 
